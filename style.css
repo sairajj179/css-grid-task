@@ -1,0 +1,121 @@
+body {
+    font-family: Arial, sans-serif;
+    padding: 20px;
+}
+
+/* Common styles */
+.container div {
+    border: 1px solid black;
+    padding: 10px;
+}
+
+/* TASK 1 */
+.task1 {
+    display: grid;
+}
+
+/* TASK 2 */
+.task2 {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+}
+
+.task2 div {
+    background-color: lightblue;
+}
+
+/* TASK 3 */
+.task3 {
+    display: grid;
+    grid-template-columns: 200px 200px 200px;
+}
+
+/* TASK 4 */
+.task4 {
+    display: grid;
+    grid-template-rows: 100px auto;
+}
+
+/* TASK 5 */
+.task5 {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+}
+
+/* TASK 6 */
+.task6 {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+}
+
+.task6 div:first-child {
+    grid-column: 1 / 3;
+}
+
+/* TASK 7 */
+.task7 {
+    display: grid;
+    grid-template-areas:
+        "header header"
+        "sidebar content"
+        "footer footer";
+    gap: 10px;
+}
+
+.header {
+    grid-area: header;
+    background: lightgray;
+}
+
+.sidebar {
+    grid-area: sidebar;
+    background: lightyellow;
+}
+
+.content {
+    grid-area: content;
+    background: lightgreen;
+}
+
+.footer {
+    grid-area: footer;
+    background: lightcoral;
+}
+
+/* TASK 8 */
+.task8 {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 10px;
+}
+
+/* TASK 9 */
+.task9 {
+    display: grid;
+    grid-template-columns: repeat(12, 1fr);
+    gap: 10px;
+}
+
+.box-a {
+    grid-column: span 6;
+    background: lightblue;
+}
+
+.box-b {
+    grid-column: span 3;
+    background: lightgreen;
+}
+
+.box-c {
+    grid-column: span 3;
+    background: lightpink;
+}
+
+/* TASK 10 */
+@supports (display: grid) {
+    .task10 {
+        display: grid;
+        grid-template-columns: 1fr 1fr 1fr;
+    }
+}
